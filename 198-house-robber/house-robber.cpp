@@ -19,7 +19,7 @@ public:
         dp[1] = max(nums[0], nums[1]);
         for(int i = 2; i < n; i++){
             int take = nums[i] + dp[i-2];
-            int skip = nums[i-1];
+            int skip = dp[i-1];
             dp[i] = max(take, skip);
         }
 
@@ -27,8 +27,10 @@ public:
     }
 
     int rob(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> dp(n, -1);
-        return solve(n - 1, nums, dp);
+        // int n = nums.size();
+        // vector<int> dp(n, -1);
+        // return solve(n - 1, nums, dp);
+
+        return solveTab(nums);
     }
 };
