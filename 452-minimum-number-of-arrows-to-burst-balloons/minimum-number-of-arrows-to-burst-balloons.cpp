@@ -9,7 +9,7 @@ public:
         int n = points.size(), ans = 1;
         int end = points[0][1];
 
-        for (int i = 1; i < n; i++){
+        for(int i = 1; i < n; i++){
             if(points[i][0] > end) ans++, end = points[i][1];
         }
 
