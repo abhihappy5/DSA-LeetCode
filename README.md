@@ -8,7 +8,7 @@
 
 > **Languages:** C++ (90), Python (1)
 >
-> **Note:** Folder prefixes use the repository's LeetSync IDs. Entries marked *README only* currently contain the problem statement `README.md` without an uploaded solution file yet.
+
 
 ## Topics
 
@@ -206,4 +206,3 @@
 
 ---
 
-*Automatically cataloged from the repository folders and LeetSync problem statements.*
